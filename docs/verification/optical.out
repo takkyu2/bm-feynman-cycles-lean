@@ -1,0 +1,13 @@
+Python=3.12.3 NumPy=2.5.5 float64, no random draws
+ring L=5 E0=-6.472135955 gap=0.316768881 checked 8 determinants
+four-chain L=5 beta=2.5 m=1 nodes=96 contact=2.298896280 F_JJ=0.587301479 F_PP=0.587301479
+four-chain L=5 beta=2.5 m=3 nodes=96 contact=2.298896280 F_JJ=1.392053805 F_PP=1.392053805
+four-chain L=5 beta=125 m=3 nodes=384 contact=2.588854382 F_JJ=0.010358938 F_PP=0.010358938
+direct hops=20971520 signed elements=1048576 contact=2.588854382 F_direct=0.010358938
+four-chain ground terms=1048576 sum_rule=2.588854382 F_spectral=0.010358938
+ring L=6 E0=-7.727406610 gap=0.263304995 checked 10 determinants
+four-chain L=6 beta=2.5 m=1 nodes=96 contact=2.317350246 F_JJ=0.583252034 F_PP=0.583252034
+four-chain L=6 beta=2.5 m=3 nodes=96 contact=2.317350246 F_JJ=1.400401407 F_PP=1.400401407
+ring L=7 E0=-8.987918415 gap=0.225345880 checked 12 determinants
+ring L=8 E0=-10.251661791 gap=0.196982807 checked 14 determinants
+optical audit ok

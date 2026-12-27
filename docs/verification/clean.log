@@ -1,0 +1,638 @@
+Package tree bc7ff6360df8cdf825f9f13bcb956329b59aebf4 from git archive
+Restored .lake/packages only, independent copies of nine public dependencies with caches
+Clean project with public dependencies only
+2026-12-27T12:57:16Z
+db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00  /home/kou/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lean
+42678ccbc2605e2f892540dc7236e009fdd1224e823d104dfd72725d2f1a52d2  /home/kou/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lake
+8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5  /home/kou/.elan/toolchains/leanprover--lean4---v4.36.0/bin/leanexport
+2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798  /home/kou/.elan/toolchains/leanprover--lean4---v4.36.0/bin/leanchecker
+ec6dd967f0c48435dbf2f5ae7d84920f21051751250f0169c9e6f925f5cddfe1  /opt/palomar/PalomarSubmission/checker-revisions.json
+git version 2.43.0
+               total        used        free      shared  buff/cache   available
+Mem:           123Gi       5.0Gi        47Gi       1.2Mi        72Gi       118Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       484G  195G  290G  41% /
+ 12:57:16 up 1 day, 12:23,  7 users,  load average: 3.15, 3.06, 3.48
+Local verification 2026-12-27T12:57:16Z workspace=/home/kou/work/lean/bm-feynman-cycles-lean/.lake/clean-bc7ff6360df8/.lake/verify.F5E9T4LQ
+JOBS=2 LEAN_NUM_THREADS=1 LEAN_IMPORT_WORKERS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONHASHSEED=0
+bubblewrap 0.12.0
+edbc45ca6d36a62a20856a62a2120ca62d736b00bf05327262d5c23acd18bf0a  /opt/palomar/bin/bwrap
+Fresh project build, dependency cache restored
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Palomar tool fingerprints
+verify_submission 5671baebca65422b9d2d7f76f623aa7c7475f236ffd2d68d1eecef04a333cc9e
+submission_contract 264b7da57bd099b7cd4da15b580b32978671a60b8b396c60920f584176224cc3
+source_requirements 971950a45500ad8ba8c9061eb51716bc1c38f411ff877c447b6de527b23d2c6d
+con-ron v4.37.0-rc2 sha256=ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Apache-2.0 sha256=cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+checkout files=250 bytes=1255817 limit=524288000
+proof, configuration and script inputs=227 sha256=d62d7ed48490986e088e7b0e0826f48301ee495c9817096a89899a1addb3a8b9
+Palomar source rules (local) {'schema_version': 1, 'module_required': True, 'maximum_lines': 10000, 'files_checked': 212}, maximum=999
+Challenge lines=999 bytes=47168
+Solution import closure=210 project modules, independent of Challenge
+matched statement texts=43 private specification slots=43
+proof source declarations with forbidden primitives or extra axioms=0
+theorem map targets=43 checked local links=177
+formalization.yaml passes Palomar's mechanical metadata contract
+sources status=0 seconds=0.31 largest_child_maxrss_KiB=104860 sampled_tree_rss_KiB=204 sampled_simultaneous_lean=0 samples=1
+dependency Cli 50810f72af7618bee62fe9800dc26e806c188703
+dependency LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+dependency Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+dependency aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+dependency batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+dependency importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+dependency mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+dependency plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+dependency proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+Challenge source dependencies 2 {'source_count': 2, 'dependencies': [{'repository': 'leanprover-community/mathlib4', 'provenance': 'allowlisted'}], 'untrusted_sources': [], 'trust_level': 'high'}
+dependencies status=0 seconds=0.26 largest_child_maxrss_KiB=90452 sampled_tree_rss_KiB=184 sampled_simultaneous_lean=0 samples=1
+permutations=5914 orders=0..7 ordered_thresholds=204 ok
+three_sites counts=56 orders=0..5 sewn_return_paths=9341 ok
+L=5 axis=0 hops=632 N=100 lengths=50,50 W=-60,+60 ok
+L=5 axis=1 hops=632 N=100 lengths=50,50 W=-60,+60 ok
+L=6 axis=0 hops=1048 N=144 lengths=72,72 W=-84,+84 ok
+L=6 axis=1 hops=1048 N=144 lengths=72,72 W=-84,+84 ok
+L=11 axis=0 hops=5888 N=484 lengths=242,242 W=-264,+264 ok
+L=11 axis=1 hops=5888 N=484 lengths=242,242 W=-264,+264 ok
+finite status=0 seconds=0.11 largest_child_maxrss_KiB=13328 sampled_tree_rss_KiB=160 sampled_simultaneous_lean=0 samples=1
+✔ [18665/18673] Built Cycles.SpectralTransfer (2.2s)
+✔ [18667/18673] Built Cycles.Dynamic (2.0s)
+✔ [18669/18673] Built Cycles.Coexistence (1.0s)
+✔ [18671/18673] Built Solution (1.9s)
+Build completed successfully (18673 jobs).
+build status=0 seconds=521.92 largest_child_maxrss_KiB=2936344 sampled_tree_rss_KiB=3960540 sampled_simultaneous_lean=1 samples=522
+Exact finite checks match logs/finite.out
+Python 3.12.3
+Linux x86_64
+0824540a84320d3d9c4bad05f848000b1b721b79628096dd959f3ccfe33e55f0  Challenge.lean
+1dcc36fe35307774500e0bb60df60d60b582044f3c268a5d4cbfc30e22b63447  Solution.lean
+6ec1fcb5630c479933441d8fd27253c40a04acae436b9f9d1082e4acd6583537  comparator.json
+9b54105f26e046636fd6075c4d254c6abec8ac08505324e8088ec07d2dc94ba5  /home/kou/work/lean/bm-feynman-cycles-lean/.lake/clean-bc7ff6360df8/.lake/verify.F5E9T4LQ/build.log
+axioms status=0 seconds=2.37 largest_child_maxrss_KiB=3732888 sampled_tree_rss_KiB=4555520 sampled_simultaneous_lean=1 samples=3
+Cycles.one_move {L : ℕ} {s t : Cycles.State L} {u : Cycles.Bit L} (h : Cycles.Hop s t u) :
+  Cycles.charge t = Cycles.charge s ∧
+    Cycles.number t = Cycles.number s ∧ Cycles.g t.spin u.1 - Cycles.g s.spin u.1 = 1 - 2 * Cycles.g s.spin u.1
+Cycles.uniform_ranks (f : BoundedContinuousFunction Cycles.Rank.Masses ℝ) :
+  Filter.Tendsto (fun n => (∑ π, f (Cycles.Rank.fractions n (Cycles.Rank.profile π))) / ↑n.factorial) Filter.atTop
+    (nhds (Cycles.Rank.PDmean ⇑f))
+Cycles.uniform_windows (a b : ℝ) (ha : 0 ≤ a) (ha' : a ≤ 1) (hb : 0 ≤ b) :
+  Filter.Tendsto (fun n => (∑ π, Cycles.Rank.fraction π a) / ↑n.factorial) Filter.atTop (nhds (1 - a)) ∧
+    Filter.Tendsto (fun n => (∑ π, Cycles.Rank.pairMass π a b) / ↑n.factorial / (↑n * (↑n - 1))) Filter.atTop
+      (nhds (max 0 (1 - a - b) ^ 2 / 2))
+Cycles.k_lower {L : ℕ} (s : Cycles.State L) {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) :
+  ↑(Cycles.volume L) * Cycles.bottom r + 52 * ↑(Cycles.penalty s) ≤ Cycles.bare s r
+Cycles.bad_bound (L : ℕ) {t r : ℝ} (ht : 0 ≤ t) (hr : 1 / 2 < r) (hr' : r < 2 / 3) :
+  0 ≤ Cycles.badWeight L t r ∧ Cycles.badWeight L t r ≤ ↑Cycles.cellDim ^ Cycles.volume L * Real.exp (-51 * t)
+Cycles.bad_rare {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) (m : ℕ) :
+  Filter.Tendsto (fun L => ↑(Cycles.period L) ^ m * Cycles.badWeight L (Cycles.beta L) r) Filter.atTop (nhds 0)
+Cycles.pressure_differences {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) :
+  Filter.Tendsto (fun L => Cycles.pressure L r - Cycles.pressure L Cycles.mu) Filter.atTop
+    (nhds (-Cycles.bottom r + Cycles.bottom Cycles.mu))
+Cycles.bm1_response :
+  HasDerivAt (fun x => -Cycles.bottom x) (37 / 4) Cycles.mu ∧
+    Filter.Tendsto (fun z => 2 * (-Cycles.bottom (Cycles.mu + z) + Cycles.bottom Cycles.mu - 37 / 4 * z) / z ^ 2)
+      (nhdsWithin 0 {0}ᶜ) (nhds (125 / 4))
+Cycles.gauge_trace (L : ℕ) (t r : ℝ) (φ : Cycles.Edge L → ℝ) : Cycles.twistZ L t r φ = ↑(Cycles.Z L t r)
+Cycles.static_zero (L : ℕ) (t r : ℝ) (a : Bool) : Cycles.helicity L t r a = 0
+Cycles.sources (L : ℕ) (r : ℝ) (a : Bool) (x y : Cycles.State L) :
+  have f := fun z => Cycles.peierls L r (Cycles.source a z) y x;
+  HasDerivAt f (-Cycles.current L r a y x) 0 ∧ HasDerivAt (deriv f) (↑(Cycles.contact L r a y x)) 0
+Cycles.local_selection {L : ℕ} (t r : ℝ) {D E : Set (Cycles.Site L)} {k : ℤ} {O P : Cycles.Op L}
+  (hO : Cycles.LocalCharge D k O) (hP : Cycles.LocalCharge E (-k) P) (hk : k ≠ 0)
+  (hsep : Disjoint (Cycles.halo D) (Cycles.halo E)) : Cycles.expect t r (O * P) = 0
+Cycles.mode_bound {L : ℕ} {t : ℝ} (ht : 0 ≤ t) (r : ℝ) (u : Cycles.Site L → ℂ) (hu : ∑ i, ‖u i‖ ^ 2 = 1) :
+  ‖Cycles.mode L t r u‖ ≤ 21
+Cycles.names {L N : ℕ} {s t : Cycles.State L} {b : Cycles.Bit L} (X Y : Cycles.Path.Seats s N) (h : Cycles.Hop s t b) :
+  Cycles.Path.ways s N * Cycles.Path.multiplicity s = N.factorial ∧
+    Fintype.card { π // Cycles.Path.joins (↑X) (↑Y) π } = Cycles.Path.multiplicity s ∧
+      (∑ i, ∑ U, if Cycles.Path.moves ⟨s, X⟩ ⟨t, U⟩ b i then 1 else 0) = ↑(s.n (Cycles.Path.dep s b)) ∧
+        Cycles.Path.ways t N * ↑(t.n (Cycles.Path.arr s b)) = Cycles.Path.ways s N * ↑(s.n (Cycles.Path.dep s b))
+Cycles.positive_paths (L : ℕ) {t : ℝ} (ht : 0 ≤ t) (r : ℝ) (a : Bool) :
+  0 < Cycles.Z L t r ∧
+    (∀ (N k : ℕ) (x : Cycles.Path.Named L N) (π : Cycles.Rank.Perm N) (w : Cycles.Path.Trail L N k),
+        0 ≤ Cycles.Path.coeff x.fst t r k * Cycles.Path.closed x π w) ∧
+      (∀ (s : Cycles.State L),
+          HasSum (fun k => Cycles.Path.coeff s t r k * Cycles.Path.slice s (Cycles.number s) a (fun x x_1 x_2 => 1) k)
+            (Cycles.heat t (Cycles.K L r) s s)) ∧
+        HasSum (Cycles.Path.layer L t r a fun x x_1 x_2 => 1) (Cycles.Z L t r) ∧
+          (Cycles.Path.average L t r a fun x x_1 x_2 => 1) = 1
+Cycles.winding_path {L N k : ℕ} (a : Bool) (x : Cycles.Path.Named L N) (π : Cycles.Rank.Perm N)
+  (w : Cycles.Path.Trail L N k) (h : Cycles.Path.closed x π w ≠ 0) :
+  (∀ C ∈ Cycles.Rank.cycles π, ∃ z, Cycles.Path.wind L (Cycles.Path.travel a x w) C = ↑z) ∧
+    ∑ C ∈ Cycles.Rank.cycles π, Cycles.Path.wind L (Cycles.Path.travel a x w) C = 0
+Cycles.winding_trace (L : ℕ) {t : ℝ} (ht : 0 ≤ t) (r : ℝ) (a : Bool) (u v : ℝ) :
+  Summable (Cycles.Path.layer L t r a (Cycles.Path.single L u)) ∧
+    Summable (Cycles.Path.layer L t r a (Cycles.Path.cross L u v)) ∧
+      Cycles.Path.I L t r a 0 + Cycles.Path.J L t r a 0 0 = 0
+Cycles.spin_vacuum (L : ℕ) :
+  ∃ u,
+    (∀ (x : Cycles.Word L), 0 < u x) ∧
+      u ⬝ᵥ u = 1 ∧
+        (Cycles.spinK L).mulVec u = Cycles.spinFloor L • u ∧
+          (∀ (x : Cycles.Word L) (b : Cycles.Bit L),
+              1 / 5 ≤ u (Cycles.flip x b) / u x ∧ u (Cycles.flip x b) / u x ≤ 5) ∧
+            ∀ (v : Cycles.Word L → ℝ),
+              1 / ↑(Cycles.period L) * (v ⬝ᵥ v - (u ⬝ᵥ v) ^ 2) ≤
+                v ⬝ᵥ (Cycles.spinK L).mulVec v - Cycles.spinFloor L * v ⬝ᵥ v
+Cycles.spin_thermal {a : ℝ} (ha : 0 < a) (m : ℕ) :
+  Filter.Tendsto (fun L => ↑(Cycles.period L) ^ m * (Cycles.spinRatio L (a * Cycles.beta L) - 1)) Filter.atTop (nhds 0)
+Cycles.absolute_pressure {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) :
+  Filter.Tendsto (fun L => Cycles.pressure L r) Filter.atTop (nhds (Cycles.pInf r))
+Cycles.pressure_at_mu : HasDerivAt Cycles.pInf (37 / 4) Cycles.mu ∧ HasDerivAt (deriv Cycles.pInf) (125 / 4) Cycles.mu
+Cycles.thermal_fraction {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) (a : Bool) {u : ℝ} (hu : 0 ≤ u) (hu' : u ≤ 1) :
+  Filter.Tendsto (fun L => Cycles.Path.average L (Cycles.beta L) r a fun x p x_1 => Cycles.Rank.fraction p u)
+    Filter.atTop (nhds (1 - u))
+Cycles.quarter (a : Bool) :
+  ∀ᶠ (L : ℕ) in Filter.atTop,
+    1 / 2 ≤ Cycles.Path.average L (Cycles.beta L) Cycles.mu a fun x p x_1 => Cycles.Rank.fraction p (1 / 4)
+Cycles.thermal_ranks {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) (a : Bool)
+  (f : BoundedContinuousFunction Cycles.Rank.Masses ℝ) :
+  Filter.Tendsto
+    (fun L =>
+      Cycles.Path.average L (Cycles.beta L) r a fun n p x => f (Cycles.Rank.fractions n (Cycles.Rank.profile p)))
+    Filter.atTop (nhds (Cycles.Rank.PDmean ⇑f))
+Cycles.seam_mixing {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) (a : Bool) (f : ℕ → (n : ℕ) → Cycles.Rank.Perm n → ℝ)
+  (hf : ∀ (L n : ℕ) (p : Cycles.Rank.Perm n), |f L n p| ≤ 1) (m : ℕ) :
+  Filter.Tendsto
+    (fun L =>
+      ↑(Cycles.period L) ^ m *
+        ((Cycles.Path.average L (Cycles.beta L) r a fun n p x => f L n p) -
+          Cycles.Path.average L (Cycles.beta L) r a fun n x x_1 => (∑ p, f L n p) / ↑n.factorial))
+    Filter.atTop (nhds 0)
+Cycles.winding_scale {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) (a : Bool) :
+  ∃ d,
+    (∀ᶠ (L : ℕ) in Filter.atTop, 1 / 4000000 ≤ d L ∧ d L ≤ 40) ∧
+      ∀ (x y : ℝ),
+        0 ≤ x →
+          0 ≤ y →
+            Filter.Tendsto
+                (fun L => Cycles.Path.I L (Cycles.beta L) r a x / Cycles.beta L - d L * (max 0 (1 - x) ^ 2 / 2))
+                Filter.atTop (nhds 0) ∧
+              Filter.Tendsto
+                (fun L => Cycles.Path.J L (Cycles.beta L) r a x y / Cycles.beta L + d L * (max 0 (1 - x - y) ^ 2 / 2))
+                Filter.atTop (nhds 0)
+Cycles.winding_growth {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) (a : Bool) {x : ℝ} (hx : 0 ≤ x) (hx' : x < 1) :
+  0 < Filter.liminf (fun L => Cycles.Path.I L (Cycles.beta L) r a x / Cycles.beta L) Filter.atTop
+Cycles.winding_ratio {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) (a : Bool) {x y : ℝ} (hx : 0 ≤ x) (hy : 0 ≤ y) :
+  Filter.Tendsto (fun L => -Cycles.Path.J L (Cycles.beta L) r a x y / Cycles.Path.I L (Cycles.beta L) r a 0)
+    Filter.atTop (nhds (max 0 (1 - x - y) ^ 2))
+Cycles.opposite_winding {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) (a : Bool) {x : ℝ} (hx : 0 < x) (hx' : x < 1 / 2) :
+  ∃ c,
+    0 < c ∧
+      0 < Filter.liminf (fun L => Cycles.Path.average L (Cycles.beta L) r a (Cycles.Path.opposed L x c)) Filter.atTop
+Cycles.probe_entries {L : ℕ} {r : ℝ} {p : Cycles.Probe.Basis L} (hp : Cycles.Probe.Valid r p) (a : Bool)
+  (i j : Cycles.State L) :
+  Cycles.Probe.Jentry p r a i j = Complex.I * ↑((p.2 i - p.2 j) * Cycles.Probe.Pentry p a i j) ∧
+    p.1.col i ⬝ᵥ (Cycles.contact L r a).mulVec (p.1.col i) = 2 * ∑ k, (p.2 k - p.2 i) * Cycles.Probe.Pentry p a i k ^ 2
+Cycles.kubo_formula (L : ℕ) {t : ℝ} (ht : 0 ≤ t) (r : ℝ) (a : Bool) {ν : ℝ} (hν : 0 < ν) :
+  Cycles.Probe.Valid r (Cycles.Probe.chosen L r) ∧
+    0 ≤ Cycles.Probe.finite L t r a ν ∧
+      ∀ (p : Cycles.Probe.Basis L),
+        Cycles.Probe.Valid r p →
+          Cycles.Probe.kubo p t r a ν = Cycles.Probe.finite L t r a ν ∧
+            Cycles.Probe.finite L t r a ν = Cycles.Probe.lehmann p t r a ν
+Cycles.optical_limit {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) (a : Bool) {ν : ℝ} (hν : 0 < ν) :
+  Filter.Tendsto (fun L => Cycles.Probe.finite L (Cycles.beta L) r a ν) Filter.atTop (nhds (Cycles.Probe.F r a ν)) ∧
+    Cycles.Probe.F r a ν = Cycles.Probe.F Cycles.mu false ν
+Cycles.bm34 {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) (a : Bool) :
+  Filter.Tendsto (Cycles.Probe.F r a) (nhdsWithin 0 (Set.Ioi 0)) (nhds 0) ∧
+    Cycles.Probe.Drude r a = 0 ∧
+      ∃ c C,
+        0 < c ∧
+          (∀ (ν : ℝ), 0 < ν → ν ≤ 1 → c ≤ Cycles.Probe.F r a ν / ν ∧ Cycles.Probe.F r a ν / ν ≤ C) ∧
+            c ≤ Filter.liminf (fun ν => Cycles.Probe.F r a ν / ν) (nhdsWithin 0 (Set.Ioi 0)) ∧
+              Filter.liminf (fun ν => Cycles.Probe.F r a ν / ν) (nhdsWithin 0 (Set.Ioi 0)) ≤
+                  Filter.limsup (fun ν => Cycles.Probe.F r a ν / ν) (nhdsWithin 0 (Set.Ioi 0)) ∧
+                Filter.limsup (fun ν => Cycles.Probe.F r a ν / ν) (nhdsWithin 0 (Set.Ioi 0)) ≤ C
+Cycles.coexistence (a : Bool) :
+  (∀ (r : ℝ),
+      1 / 2 < r → r < 2 / 3 → Filter.Tendsto (fun L => Cycles.pressure L r) Filter.atTop (nhds (Cycles.pInf r))) ∧
+    (HasDerivAt Cycles.pInf (37 / 4) Cycles.mu ∧ HasDerivAt (deriv Cycles.pInf) (125 / 4) Cycles.mu) ∧
+      (∀ (L : ℕ) (t : ℝ) (D E : Set (Cycles.Site L)) (k : ℤ) (O P : Cycles.Op L),
+          Cycles.LocalCharge D k O →
+            Cycles.LocalCharge E (-k) P →
+              k ≠ 0 → Disjoint (Cycles.halo D) (Cycles.halo E) → Cycles.expect t Cycles.mu (O * P) = 0) ∧
+        (∀ (L : ℕ) (t : ℝ),
+            0 ≤ t → ∀ (u : Cycles.Site L → ℂ), ∑ i, ‖u i‖ ^ 2 = 1 → ‖Cycles.mode L t Cycles.mu u‖ ≤ 21) ∧
+          (∀ (L : ℕ) (t : ℝ), Cycles.helicity L t Cycles.mu a = 0) ∧
+            (∀ (ν : ℝ),
+                0 < ν →
+                  Filter.Tendsto (fun L => Cycles.Probe.finite L (Cycles.beta L) Cycles.mu a ν) Filter.atTop
+                    (nhds (Cycles.Probe.F Cycles.mu a ν))) ∧
+              (Filter.Tendsto (Cycles.Probe.F Cycles.mu a) (nhdsWithin 0 (Set.Ioi 0)) (nhds 0) ∧
+                  Cycles.Probe.Drude Cycles.mu a = 0 ∧
+                    ∃ c C,
+                      0 < c ∧
+                        (∀ (ν : ℝ),
+                            0 < ν →
+                              ν ≤ 1 → c ≤ Cycles.Probe.F Cycles.mu a ν / ν ∧ Cycles.Probe.F Cycles.mu a ν / ν ≤ C) ∧
+                          c ≤ Filter.liminf (fun ν => Cycles.Probe.F Cycles.mu a ν / ν) (nhdsWithin 0 (Set.Ioi 0)) ∧
+                            Filter.liminf (fun ν => Cycles.Probe.F Cycles.mu a ν / ν) (nhdsWithin 0 (Set.Ioi 0)) ≤
+                                Filter.limsup (fun ν => Cycles.Probe.F Cycles.mu a ν / ν) (nhdsWithin 0 (Set.Ioi 0)) ∧
+                              Filter.limsup (fun ν => Cycles.Probe.F Cycles.mu a ν / ν) (nhdsWithin 0 (Set.Ioi 0)) ≤
+                                C) ∧
+                (∀ (x : ℝ),
+                    0 < x →
+                      x < 1 →
+                        Filter.Tendsto
+                          (fun L =>
+                            Cycles.Path.average L (Cycles.beta L) Cycles.mu a fun x_1 p x_2 => Cycles.Rank.fraction p x)
+                          Filter.atTop (nhds (1 - x))) ∧
+                  (∀ (f : BoundedContinuousFunction Cycles.Rank.Masses ℝ),
+                      Filter.Tendsto
+                        (fun L =>
+                          Cycles.Path.average L (Cycles.beta L) Cycles.mu a fun n p x =>
+                            f (Cycles.Rank.fractions n (Cycles.Rank.profile p)))
+                        Filter.atTop (nhds (Cycles.Rank.PDmean ⇑f))) ∧
+                    (∀ (L N k : ℕ) (x : Cycles.Path.Named L N) (π : Cycles.Rank.Perm N) (w : Cycles.Path.Trail L N k),
+                        Cycles.Path.closed x π w ≠ 0 →
+                          ∑ C ∈ Cycles.Rank.cycles π, Cycles.Path.wind L (Cycles.Path.travel a x w) C = 0) ∧
+                      (∀ (L : ℕ) (t : ℝ),
+                          0 ≤ t → Cycles.Path.I L t Cycles.mu a 0 + Cycles.Path.J L t Cycles.mu a 0 0 = 0) ∧
+                        0 <
+                            Filter.liminf (fun L => Cycles.Path.I L (Cycles.beta L) Cycles.mu a (1 / 4) / Cycles.beta L)
+                              Filter.atTop ∧
+                          (∀ᶠ (L : ℕ) in Filter.atTop, 0 < Cycles.Path.I L (Cycles.beta L) Cycles.mu a 0) ∧
+                            Filter.Tendsto
+                                (fun L =>
+                                  -Cycles.Path.J L (Cycles.beta L) Cycles.mu a (1 / 4) (1 / 4) /
+                                    Cycles.Path.I L (Cycles.beta L) Cycles.mu a 0)
+                                Filter.atTop (nhds (1 / 4)) ∧
+                              ∃ c,
+                                0 < c ∧
+                                  0 <
+                                    Filter.liminf
+                                      (fun L =>
+                                        Cycles.Path.average L (Cycles.beta L) Cycles.mu a
+                                          (Cycles.Path.opposed L (1 / 4) c))
+                                      Filter.atTop
+Cycles.history_measure (L : ℕ) {t : ℝ} (ht : 0 ≤ t) (r : ℝ) :
+  MeasureTheory.IsProbabilityMeasure (Cycles.Path.law L t r) ∧
+    ∀ (a : Bool) (F : Cycles.Path.Statistic) (b : ℝ) (m : ℕ),
+      0 ≤ b →
+        (∀ (n : ℕ) (π : Cycles.Rank.Perm n) (d : Fin n → ℤ), |F n π d| ≤ b * (∑ i, |↑(d i)|) ^ m) →
+          MeasureTheory.Integrable (Cycles.Path.observe a F) (Cycles.Path.law L t r) ∧
+            ∫ (h : Cycles.Path.History L), Cycles.Path.observe a F h ∂Cycles.Path.law L t r =
+              Cycles.Path.average L t r a F
+Cycles.pd_convergence {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) :
+  (∀ (u : Cycles.Rank.Draws), Filter.Tendsto (fun k => Cycles.Rank.gem k u) Filter.atTop (nhds (Cycles.Rank.pd u))) ∧
+    (∀ᵐ (u : Cycles.Rank.Draws) ∂Cycles.Rank.uniforms,
+        ‖Cycles.Rank.pd u‖ = 1 ∧ (∀ (i : ℕ), 0 ≤ ↑(Cycles.Rank.pd u) i) ∧ Antitone fun i => ↑(Cycles.Rank.pd u) i) ∧
+      ∃ P Q,
+        (∀ (L : ℕ), ↑(P L) = MeasureTheory.Measure.map Cycles.Path.masses (Cycles.Path.law L (Cycles.beta L) r)) ∧
+          ↑Q = MeasureTheory.Measure.map Cycles.Rank.pd Cycles.Rank.uniforms ∧ Filter.Tendsto P Filter.atTop (nhds Q)
+Cycles.winding_event {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) (a : Bool) :
+  ∃ c,
+    0 < c ∧
+      0 <
+        Filter.liminf
+          (fun L =>
+            (Cycles.Path.law L (Cycles.beta L) r).real
+              {h | Cycles.Path.observe a (Cycles.Path.opposed L (1 / 4) c) h = 1})
+          Filter.atTop
+Cycles.matsubara (L : ℕ) (t r : ℝ) (a : Bool) {ν : ℝ} (hν : 0 < ν) {n : ℕ} (hn : ν * t = ↑n * (2 * Real.pi)) :
+  have J := (Cycles.current L r a).map Complex.im;
+  Cycles.Probe.finite L t r a ν =
+    ((Cycles.heat t (Cycles.K L r) * Cycles.contact L r a).trace / Cycles.Z L t r -
+        ∫ (s : ℝ) in 0..t,
+          Real.cos (ν * s) *
+            ((Cycles.heat (t - s) (Cycles.K L r) * (J * Cycles.heat s (Cycles.K L r) * J.transpose)).trace /
+              Cycles.Z L t r)) /
+      ↑(Cycles.volume L)
+Cycles.bare_blocks {L q : ℕ} (t r : ℝ) (I J : Fin q → Cycles.Site L) (h : Cycles.Path.count I ≠ Cycles.Path.count J) :
+  Cycles.reduced t r I J = 0
+Cycles.bare_modes {L q : ℕ} {t : ℝ} (ht : 0 ≤ t) (r : ℝ) (u : (Fin q → Cycles.Site L) → ℂ) (hu : ∑ I, ‖u I‖ ^ 2 = 1) :
+  ‖Cycles.occupation t r u‖ ≤ ↑q.factorial * 21 ^ q
+Cycles.no_condensate (q : ℕ) (r : ℝ) (u : (L : ℕ) → (Fin q → Cycles.Site L) → ℂ)
+  (hu : ∀ (L : ℕ), ∑ I, ‖u L I‖ ^ 2 = 1) :
+  Filter.Tendsto (fun L => ‖Cycles.occupation (Cycles.beta L) r (u L)‖ / ↑(Cycles.volume L)) Filter.atTop (nhds 0)
+Cycles.compressibility {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) :
+  Filter.Tendsto (fun L => Cycles.pressure L r) Filter.atTop (nhds (Cycles.pInf r)) ∧
+    HasDerivAt Cycles.pInf (Cycles.density r) r ∧
+      Filter.Tendsto (fun z => 2 * (Cycles.pInf (r + z) - Cycles.pInf r - Cycles.density r * z) / z ^ 2)
+        (nhdsWithin 0 {0}ᶜ) (nhds (2 / (1 - r) ^ 3))
+Cycles.number_law {r : ℝ} (hr : 1 / 2 < r) (hr' : r < 2 / 3) (a : Bool) :
+  Filter.Tendsto
+    (fun L => Cycles.Path.average L (Cycles.beta L) r a fun n x x_1 => |↑n / ↑(Cycles.volume L) - Cycles.density r|)
+    Filter.atTop (nhds 0)
+'Cycles.one_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.uniform_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.uniform_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.k_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.bad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.bad_rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.pressure_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.bm1_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.gauge_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.static_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.local_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.mode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.names' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.positive_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.winding_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.winding_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.spin_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.spin_thermal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.absolute_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.pressure_at_mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.thermal_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.thermal_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.seam_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.winding_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.winding_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.winding_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.opposite_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.probe_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.kubo_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.optical_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.bm34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.coexistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.history_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.pd_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.winding_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.matsubara' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.bare_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.bare_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.no_condensate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.compressibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.number_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Rank.marked_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Rank.cycleCensus_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Rank.gem_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Rank.pd_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Rank.pd_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Rank.pd_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Rank.mean_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Rank.mean_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Box.compensate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Tile.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Tile.Matches.regular' depends on axioms: [propext, Quot.sound]
+'Cycles.Tile.Matches.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Tile.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.optimal_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.K_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.lifted_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.upper_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Z_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.partition_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.partition_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.relative_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.derivative_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.k_peierls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.oneBody_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.ways_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.relabel_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.closed_bose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.path_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.transported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.bad_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.good_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.single_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.cross_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.positive_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.one_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.free_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Polar.anti_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Polar.periodic_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Polar.cosec_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Polar.slope_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.project_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.vacuum_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.vacuum_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.cut_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.physical_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.spin_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.good_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.spin_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.spin_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Swap.Fixed.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Swap.energy_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Swap.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Swap.ker_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Swap.low_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Swap.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Swap.Action.convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Swap.uniform_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Swap.Action.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.RForm.trace_heat_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.RForm.gap_by_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.SpaceMix.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.SpaceMix.pair_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.SpaceMix.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.SpaceMix.current_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.SpaceMix.tag_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.tagged_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.G_vac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.heat_scatter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.seam_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.tag_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.varied_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.return_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.gap_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.seam_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.error_rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.trace_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.amplitude_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.obs_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.regular_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.total_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.probe_rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.quad_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.cov_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.diffusivity_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.mark_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.CForm.Frame.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.diamagnetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.mag_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.reverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.cosine_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.second_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.product_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.Accurate.product_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.cross_obs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.mean_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.mobility_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.cross_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.row_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.single_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.Prepared.loss_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.Prepared.pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.Prepared.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.all_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Mark.probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.lower_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.lower_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.wick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.wick_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.spatial_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.temporal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.table_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.temporal_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.spatial_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.spatial_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.spatial_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.temporal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Reflect.Generator.exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Reflect.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.RForm.Gap.vacuum_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.Ground.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.RForm.prop_bend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.Ground.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.Ground.rp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.Ground.space_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.f_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.f_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.f_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.f_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.f_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.f_lower_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.null_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.shift_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.energy_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.dispersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.odd_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.RForm.Gap.relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.Ground.many_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.Ground.mean_static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.Ground.mean_relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.Ground.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Spin.Ground.time_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.transition_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.quad_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.quad_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.quad_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.growth_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.alternating_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.alt_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.alternate_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.growth_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.growth_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.factor_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.peak_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.peak_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.kernel_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.positive_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.anti_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.drain_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.string_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.nested_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.built_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.nested_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.oneMom_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.moment_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.moment_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.near_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.power_sum_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.jet_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.jet_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.error_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.all_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.fixed_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.reference_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Optic.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.current_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.contact_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.kubo_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.value_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.RForm.finite_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.row_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.lifted_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.lifted_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.strand_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.strand_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.total_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.total_polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.line_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.RForm.Frame.weighted_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.excess_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.excess_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.at_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.F_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.optical_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.chance_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.normalized_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.law_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Path.law_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.fourier_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.velocity_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.current_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.scalar_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Probe.heat_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Bare.lower_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Bare.lower_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Bare.lower_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Bare.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Bare.matrix_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Bare.entry_bd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Bare.block_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Bare.mode_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Bare.mode_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Filling.as_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Filling.weight_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Filling.slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycles.Filling.deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+#check verified types=43
+#print axioms checked=290 standard whitelist only, sha256=2c03976e8ee17dc1e8fb70dd169e651630288174b0a17f60f9e5f968333da388
+VM-only external kernel configuration {'con-ron': ['/opt/palomar/bin/con-ron', '--jobs=2', '--verified']}
+Resolving dependencies
+Building Challenge
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Cycles.one_move, Cycles.uniform_ranks, Cycles.uniform_windows, Cycles.k_lower, Cycles.bad_bound, Cycles.bad_rare, Cycles.pressure_differences, Cycles.bm1_response, Cycles.gauge_trace, Cycles.static_zero, Cycles.sources, Cycles.local_selection, Cycles.mode_bound, Cycles.names, Cycles.positive_paths, Cycles.winding_path, Cycles.winding_trace, Cycles.spin_vacuum, Cycles.spin_thermal, Cycles.absolute_pressure, Cycles.pressure_at_mu, Cycles.thermal_fraction, Cycles.quarter, Cycles.thermal_ranks, Cycles.seam_mixing, Cycles.winding_scale, Cycles.winding_growth, Cycles.winding_ratio, Cycles.opposite_winding, Cycles.probe_entries, Cycles.kubo_formula, Cycles.optical_limit, Cycles.bm34, Cycles.coexistence, Cycles.history_measure, Cycles.pd_convergence, Cycles.winding_event, Cycles.matsubara, Cycles.bare_blocks, Cycles.bare_modes, Cycles.no_condensate, Cycles.compressibility, Cycles.number_law, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (18670 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Cycles.one_move, Cycles.uniform_ranks, Cycles.uniform_windows, Cycles.k_lower, Cycles.bad_bound, Cycles.bad_rare, Cycles.pressure_differences, Cycles.bm1_response, Cycles.gauge_trace, Cycles.static_zero, Cycles.sources, Cycles.local_selection, Cycles.mode_bound, Cycles.names, Cycles.positive_paths, Cycles.winding_path, Cycles.winding_trace, Cycles.spin_vacuum, Cycles.spin_thermal, Cycles.absolute_pressure, Cycles.pressure_at_mu, Cycles.thermal_fraction, Cycles.quarter, Cycles.thermal_ranks, Cycles.seam_mixing, Cycles.winding_scale, Cycles.winding_growth, Cycles.winding_ratio, Cycles.opposite_winding, Cycles.probe_entries, Cycles.kubo_formula, Cycles.optical_limit, Cycles.bm34, Cycles.coexistence, Cycles.history_measure, Cycles.pd_convergence, Cycles.winding_event, Cycles.matsubara, Cycles.bare_blocks, Cycles.bare_modes, Cycles.no_condensate, Cycles.compressibility, Cycles.number_law, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+Replay input con-ron bytes=522100820 sha256=b243382c0a127bea5419eb63d0664d516d80cc5dcb56f2d377cb41a7d4248341
+con-ron: accepted 63602 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Replay input leanchecker bytes=522100820 sha256=b243382c0a127bea5419eb63d0664d516d80cc5dcb56f2d377cb41a7d4248341
+Lean default kernel accepts the solution
+Your solution is okay!
+comparator status=0 seconds=159.42 largest_child_maxrss_KiB=1055952 sampled_tree_rss_KiB=7286552 sampled_simultaneous_lean=0 samples=160
+con-ron first_to_last_s=13.01 sampled_rss_KiB=496160 samples=14
+leanchecker first_to_last_s=88.06 sampled_rss_KiB=866084 samples=89
+leanexport first_to_last_s=32.02 sampled_rss_KiB=7171888 samples=28
+one Solution export for both kernels, matched targets=43 bytes=522100820 sha256=b243382c0a127bea5419eb63d0664d516d80cc5dcb56f2d377cb41a7d4248341
+Local verification passed 2026-12-27T13:08:41Z total_seconds=685
+full status=0 seconds=684.17 largest_child_maxrss_KiB=3732888 sampled_tree_rss_KiB=7308400 sampled_simultaneous_lean=1 samples=684
+con-ron first_to_last_s=12.01 sampled_rss_KiB=451320 samples=13
+leanchecker first_to_last_s=87.08 sampled_rss_KiB=902956 samples=88
+leanexport first_to_last_s=32.03 sampled_rss_KiB=7171888 samples=28
+Clean replay finished, proof inputs unchanged

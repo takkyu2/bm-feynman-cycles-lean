@@ -1,0 +1,8 @@
+permutations=5914 orders=0..7 ordered_thresholds=204 ok
+three_sites counts=56 orders=0..5 sewn_return_paths=9341 ok
+L=5 axis=0 hops=632 N=100 lengths=50,50 W=-60,+60 ok
+L=5 axis=1 hops=632 N=100 lengths=50,50 W=-60,+60 ok
+L=6 axis=0 hops=1048 N=144 lengths=72,72 W=-84,+84 ok
+L=6 axis=1 hops=1048 N=144 lengths=72,72 W=-84,+84 ok
+L=11 axis=0 hops=5888 N=484 lengths=242,242 W=-264,+264 ok
+L=11 axis=1 hops=5888 N=484 lengths=242,242 W=-264,+264 ok

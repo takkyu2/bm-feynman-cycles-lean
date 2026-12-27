@@ -1,0 +1,307 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Macroscopic Feynman Cycles with Canceling Windings in a Compressible Two-Dimensional Boson Model",
+    "description": "We construct a finite-range, single-component two-dimensional lattice boson model on periodic square tori of all integer side lengths L_phys = L + 5 >= 5 (volume V = L_phys^2) with a single charged bosonic orbital per site (occupancy 0 <= n_x <= 21), four two-state spins per directed nearest-neighbor bond, and finite-alphabet classical neutral fields, without any direct pairwise exchange term or auxiliary charged species. Every single spin flip reverses the four-spin bond parity g_e in {0, 1} and transfers exactly one physical boson across bond e in direction 1 - 2 g_e, conserving the local charge q_x = n_x + (div g)_x - 4 at every site. In the same unconditioned grand canonical thermal trace Z_L(beta, mu) = Tr exp(-beta K_L(mu)) at unit hopping J = 1, chemical potential mu in (1/2, 2/3) (in particular mu = 3/5), and cubic cooling beta = L_phys^3, we prove forty-three theorems unifying four phenomena: (1) Thermodynamics and absence of condensation: the limiting pressure is p(mu) = 32/pi + 4 mu + mu^2/(1 - mu), giving finite density rho(mu) = 3 + (1 - mu)^(-2) (37/4 at mu = 3/5), positive two-sided compressibility kappa(mu) = 2/(1 - mu)^3 (125/4 at mu = 3/5), mean-absolute convergence E|N/V - rho(mu)| -> 0 of the empirical path particle density, strict vanishing of separated nonzero-charge two-point functions for local operators with disjoint one-step halos, and uniform upper bounds |sum_{I, J} conj(u_I) <b_I^* b_J> u_J| <= q! 21^q on every normalized bare q-body mode (in particular <= 21 for one-body modes), excluding extensive bare condensation at every fixed order q. (2) Static and imaginary-frequency linear response: every static linkwise Peierls phase cancels identically from the partition function, forcing vanishing static helicity modulus Upsilon_{L,a} = 0 on both axes at every finite box, temperature, and chemical potential; in any real orthonormal energy eigenbasis the finite-volume Matsubara kernel F_{L,a}(nu) is basis-independent, nonnegative, and agrees with the imaginary-time current-current plus contact integral at positive Matsubara frequencies nu beta in 2 pi N; at fixed nu > 0, F_{L,a}(nu) converges as L -> infinity (beta = L_phys^3) to an axis- and mu-independent limit F(nu) with vanishing Drude weight D = lim_{nu -> 0+} F(nu) = 0 and two-sided linear infrared bounds 0 < c <= F(nu)/nu <= C < infinity on (0, 1]. (3) Macroscopic Feynman exchange cycles on the physical named-particle path measure: resolving the full grand canonical trace (including defective neutral-field sectors and the vacuum) into a positive probability measure on countable named-particle histories closed by within-orbital permutations, the ranked cycle-length fractions converge weakly in the l^1 topology to the Poisson-Dirichlet distribution PD(1), with expected fraction in cycles of length at least a N converging to 1 - a for all a in [0, 1]. (4) Pathwise-canceling macroscopic cycle windings: in every admissible closed history the individual cycle windings W_C are integers summing identically to zero (sum_C W_C = 0), and at every finite beta >= 0 the full variance and ordered off-diagonal cross-winding sum satisfy I_L(0) + J_L(0, 0) = 0; yet under cubic cooling beta = L_phys^3 there exists a uniformly bounded positive scale d_L in [1/4000000, 40] such that I_L(x)/beta - d_L max(0, 1 - x)^2 / 2 -> 0 and J_L(x, y)/beta + d_L max(0, 1 - x - y)^2 / 2 -> 0 for all x, y >= 0, yielding liminf I_L(x)/beta > 0 for every 0 <= x < 1, -J_L(x, y)/I_L(0) -> max(0, 1 - x - y)^2 (in particular 1/4 at x = y = 1/4), and for each axis and each threshold x in (0, 1/2) a constant c > 0 such that the probability of a single sampled history simultaneously containing two distinct cycles of length at least x N winding by at least +c sqrt(beta) and at most -c sqrt(beta) has strictly positive liminf. All forty-three comparison targets in the Cycles namespace are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and were verified locally on x86_64 Linux by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Macroscopic Feynman Cycles with Canceling Windings in a Compressible Two-Dimensional Boson Model",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal proof establishing the coexistence of compressible non-condensed Bose-metal thermodynamics, vanishing static helicity modulus, vanishing Drude weight, two-sided linear imaginary-frequency optical response, Poisson-Dirichlet PD(1) macroscopic Feynman exchange cycles, and pathwise-canceling macroscopic counterflow windings in the same unconditioned grand canonical thermal trace of a finite-range two-dimensional single-charged-orbital lattice boson model. Key proof components include a real-space dyadic double box-averaging compensated-product lower bound and exact modular integer realization for the classical neutral fields; exact diagonalization and spectral gap of critical periodic one-dimensional transverse-field Ising chains via real polar orthogonal matrices and a tensor Walsh transform; uniformized positive named-particle path expansions closing at within-orbital seams; invariant-subspace dimension bounds on the regular representation of S_N combined with two-hop path-comparison Dirichlet-form inequalities for superpolynomial seam mixing; a real-phase cosine-remainder perturbation method with fourth-moment control for diffusive cycle winding, ordered cross-winding ratios, and simultaneous opposite-winding lower bounds; and exact Toeplitz-Cauchy determinant asymptotics, spatial reflection positivity, real two-step translation dispersion bounds, and iterative Taylor continuation for the fixed-frequency four-chain optical limit. See docs/Proof.md for the complete mathematical roadmap."
+    },
+    {
+      "title": "Atomic Theory of the λ Transition in Helium",
+      "authors": [
+        {
+          "name": "Richard P. Feynman"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.91.1291",
+      "location": "Physical Review 91, 1291–1301 (1953)",
+      "note": "Foundational path-integral representation of the bosonic partition function as a sum over particle permutations and exchange cycles. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Path-integral computation of superfluid densities",
+      "authors": [
+        {
+          "name": "E. L. Pollock"
+        },
+        {
+          "name": "D. M. Ceperley"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.36.8343",
+      "location": "Physical Review B 36, 8343–8352 (1987)",
+      "note": "Foundational winding-number relation equating static superfluid stiffness to total winding variance. Here the total winding vanishes identically on every closed history while individual macroscopic cycles exhibit diffusive counterflow windings. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Insulator, metal, or superconductor: The criteria",
+      "authors": [
+        {
+          "name": "Douglas J. Scalapino"
+        },
+        {
+          "name": "Steven R. White"
+        },
+        {
+          "name": "Shoucheng Zhang"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.47.7995",
+      "location": "Physical Review B 47, 7995–8007 (1993)",
+      "note": "Background characterization distinguishing static superfluid stiffness, Drude weight, and dissipative low-frequency response in lattice models. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Percolation transition in the Bose gas",
+      "authors": [
+        {
+          "name": "András Sütő"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1088/0305-4470/26/18/031",
+      "location": "Journal of Physics A: Mathematical and General 26, 4689–4710 (1993)",
+      "note": "Background on macroscopic exchange cycles in bosonic systems. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Random discrete distributions",
+      "authors": [
+        {
+          "name": "J. F. C. Kingman"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1111/j.2517-6161.1975.tb01024.x",
+      "location": "Journal of the Royal Statistical Society: Series B (Methodological) 37, 1–15 (1975)",
+      "note": "Foundational introduction of the Poisson–Dirichlet distribution. No theorem from this paper is assumed."
+    },
+    {
+      "title": "The one-dimensional Ising model with a transverse field",
+      "authors": [
+        {
+          "name": "Pierre Pfeuty"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/0003-4916(70)90270-8",
+      "location": "Annals of Physics 57, 79–90 (1970)",
+      "note": "Background exact solution of the one-dimensional transverse-field Ising chain via Jordan–Wigner fermions. Here the critical chain spectrum, spectral gap, ground-state parity, and Toeplitz–Cauchy determinant asymptotics are proved from first principles in Lean."
+    },
+    {
+      "title": "Colloquium: Anomalous metals: Failed superconductors",
+      "authors": [
+        {
+          "name": "Aharon Kapitulnik"
+        },
+        {
+          "name": "Steven A. Kivelson"
+        },
+        {
+          "name": "Boris Spivak"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/RevModPhys.91.011002",
+      "location": "Reviews of Modern Physics 91, 011002 (2019)",
+      "note": "Physical review of two-dimensional anomalous and Bose-metal phenomenology. No result from this review is assumed."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/dilute-bh-permutation-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization from which Cycles/{Statement,Classes,Sticks,Uniform}.lean adapt the model-independent uniform-permutation cycle counting, stick-breaking PD(1) construction, and weak-convergence portmanteau utilities. No Bose-gas Hamiltonian or mixing bound is imported; there is no Lake dependency."
+    },
+    {
+      "id": "https://github.com/takkyu2/mott-winding-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25613873) from which Cycles/Kernel.lean adapts elementary finite-matrix power-series and intertwining identities. None of the three-dimensional Mott-insulator results enter this package; there is no Lake dependency."
+    },
+    {
+      "id": "https://github.com/takkyu2/cubic-bose-hubbard-mott-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25613900) from which Cycles/Perron.lean adapts the model-independent finite stoquastic Perron argument for irreducible real matrices. There is no Lake dependency."
+    },
+    {
+      "id": "https://github.com/takkyu2/bh-density-response-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization from which Cycles/Modes.lean adapts elementary real spectral matrix identities. No response or gap assumption is transferred; there is no Lake dependency."
+    },
+    {
+      "id": "https://github.com/takkyu2/master-pinch-lean",
+      "relationship": "other",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25613878) establishing zero-temperature necessary conditions for metallic imaginary-frequency optical response (zero Drude weight and two-sided linear infrared bounds) that motivate the optical response conventions here. No code or hypothesis is imported."
+    },
+    {
+      "id": "https://github.com/takkyu2/bm-cylinder-z-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization whose local verification and timing harness informed scripts/{audit.py,verify.sh,compare.sh,measure.py,bwrap-threads.sh}. Zero Lean code or compiled dependencies are shared."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, verification scripts, and documentation.",
+        "prompting_notes": "The author supplied the finite-range two-dimensional Bose-metal model, the coexistence targets uniting thermodynamics, charge selection, bare-mode non-condensation, imaginary-frequency optical response, PD(1) Feynman exchange cycles, and pathwise-canceling macroscopic counterflow windings, analytical proof ingredients, and verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All forty-three comparison targets listed in comparator.json (exported by Solution.lean) and their complete 210-module proof dependency closure (Solution.lean plus 209 Cycles/ modules) are proved, with no proof module importing Challenge.lean. Challenge.lean declares forty-three private statement-only axioms spec_* passed directly to forty-three public theorems of matching types; these private declarations are absent from Solution.lean and excluded from permitted_axioms.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {"declaration": "Cycles.one_move", "file": "Cycles/Move.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.uniform_ranks", "file": "Cycles/Uniform.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.uniform_windows", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.k_lower", "file": "Cycles/Lower.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.bad_bound", "file": "Cycles/Weight.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.bad_rare", "file": "Cycles/Pressure.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.pressure_differences", "file": "Cycles/Pressure.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.bm1_response", "file": "Cycles/Pressure.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.gauge_trace", "file": "Cycles/Gauge.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.static_zero", "file": "Cycles/Gauge.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.sources", "file": "Cycles/Gauge.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.local_selection", "file": "Cycles/Selection.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.mode_bound", "file": "Cycles/Selection.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.names", "file": "Cycles/Paths.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.positive_paths", "file": "Cycles/Paths.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.winding_path", "file": "Cycles/Paths.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.winding_trace", "file": "Cycles/Paths.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.spin_vacuum", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.spin_thermal", "file": "Solution.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.absolute_pressure", "file": "Cycles/Absolute.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.pressure_at_mu", "file": "Cycles/Absolute.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.thermal_fraction", "file": "Cycles/Thermal.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.quarter", "file": "Cycles/Thermal.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.thermal_ranks", "file": "Cycles/Thermal.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.seam_mixing", "file": "Cycles/Thermal.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.winding_scale", "file": "Cycles/WindingLaw.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.winding_growth", "file": "Cycles/WindingLaw.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.winding_ratio", "file": "Cycles/WindingLaw.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.opposite_winding", "file": "Cycles/WindingLaw.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.probe_entries", "file": "Cycles/Dynamic.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.kubo_formula", "file": "Cycles/Dynamic.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.optical_limit", "file": "Cycles/Dynamic.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.bm34", "file": "Cycles/Dynamic.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.coexistence", "file": "Cycles/Coexistence.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.history_measure", "file": "Cycles/SampleLaw.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.pd_convergence", "file": "Cycles/SampleLaw.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.winding_event", "file": "Cycles/SampleLaw.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.matsubara", "file": "Cycles/Matsubara.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.bare_blocks", "file": "Cycles/Bare.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.bare_modes", "file": "Cycles/Bare.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.no_condensate", "file": "Cycles/Bare.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.compressibility", "file": "Cycles/Bare.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []},
+      {"declaration": "Cycles.number_law", "file": "Cycles/Filling.lean", "sorry_count": 0, "axioms": ["propext", "Classical.choice", "Quot.sound"], "comparator_config": "comparator.json", "literature_dependencies": []}
+    ]
+  },
+  "fidelity": {
+    "divergences": "The Lean natural-number parameter L shifts the physical torus side length by five: period L = L + 5 >= 5, volume L = (L + 5)^2, and beta L = (L + 5)^3, covering every integer period (odd and even alike) from 5 upward. The model is single-component (p = 1) at unit hopping (J = 1), with hard per-site bosonic occupancy cutoff n_x in Fin 22 (0 <= n_x <= 21) and finite-alphabet classical neutral fields A_x, B_x in {0, 1, 2, 3} and C_{0,x}, C_{1,x}, C_{2,x} in {-1, 0, 1}; every assignment (including defective sectors with penalty > 0 and the vacuum N = 0) is retained in the full grand canonical trace Z L t r. Although Path.average uses Mathlib's totalized tsum, Probe.chosen uses Classical.epsilon, Probe.F and Probe.Drude and Rank.pd use Filter.limUnder, Rank.pack falls back to 0 off l^1, and helicity uses totalized deriv, each totalization is explicitly justified by proven theorems: positive_paths proves 0 < Z L t r and HasSum to each diagonal heat-kernel entry and to Z L t r; winding_trace proves Summable for both I and J at arbitrary thresholds; history_measure proves IsProbabilityMeasure (Path.law L t r) and equality of Lebesgue integral and tsum average for every polynomially displacement-bounded statistic; pd_convergence proves pointwise convergence gem k u -> pd u for every draw sequence u and almost-sure unit l^1 norm, nonnegativity, and monotonicity of pd u; kubo_formula proves Valid r (Probe.chosen L r) and basis independence across every real orthonormal eigenbasis; optical_limit proves genuine Tendsto to Probe.F r a nu at every fixed nu > 0; bm34 proves genuine Tendsto (Probe.F r a) -> 0 as nu -> 0+ (matching Probe.Drude r a = 0) and explicit finite upper/lower envelopes; gauge_trace proves twistZ L t r phi = Z L t r identically for all static link fields, so the constant-function derivatives in static_zero are genuine (for t > 0, helicity is the physical free-energy curvature per site; at t = 0 the formal division by t = 0 yields 0 identically); and sources proves genuine HasDerivAt first and second derivatives for current and contact. In local_selection, LocalCharge D k O is a relaxation of finite support allowing matrix elements to depend arbitrarily on exterior degrees of freedom while restricting particle-number and outgoing-spin changes to D; the separation hypothesis requires Disjoint (halo D) (halo E) where halo D adds one positive-axis step from D. In bare_modes and no_condensate, ordered q-tuples of sites (including repeated sites, with falling-factorial lowering amplitudes) are bounded by q! 21^q at every t >= 0 and real r. All limiting theorems at cubic cooling fix nu > 0 before taking L -> infinity (optical_limit) and take nu -> 0+ afterwards (bm34), and compute thermodynamic derivatives of the limiting pressure pInf rather than differentiating finite-box error terms. The mobility scale d L in winding_scale lies in [1/4000000, 40] eventually without claiming that d L converges to a single constant, and the infrared bounds in bm34 do not claim that F(nu)/nu converges as nu -> 0+. The simultaneous opposite-winding event in opposite_winding, winding_event, and coexistence holds on each coordinate axis separately (both axes are measured on the same history space Path.History L). No claim is made regarding pointwise real-frequency DC conductivity, macroscopic cycles at fixed positive temperature (taking L -> infinity before beta -> infinity), stability under general perturbations, or optimal cooling thresholds. Deterministic finite-size cross-checks in scripts/finite.py and scripts/optical.py are independent convention audits outside comparator.json."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified on a dedicated x86_64 Linux host via scripts/clean.sh and scripts/verify.sh (clean build of Challenge plus Solution and all 209 Cycles/ modules—211 buildable project modules—zero errors, zero warnings, full axiom audit on 290 declarations, exact finite combinatorics checks, and dual-kernel Lake Comparator replay with con-ron --jobs=2 --verified accepting 63,602 declarations and Lean's default kernel accepting the identical 522,100,820-byte export), plus offline PalomarSubmission static validation. Subsequent standalone packaging edited comments only in nine Lean files (removing internal monorepo commit references and note labels), leaving 100% of non-comment Lean code byte-for-byte identical to the verified build, and replaced Japanese drafts with English documentation and Palomar v0.4 metadata. These checks constitute local self-assessment rather than independent peer review. See docs/Verification.md for complete records."
+  },
+  "alignment": {
+    "targets": [
+      "Cycles.one_move",
+      "Cycles.uniform_ranks",
+      "Cycles.uniform_windows",
+      "Cycles.k_lower",
+      "Cycles.bad_bound",
+      "Cycles.bad_rare",
+      "Cycles.pressure_differences",
+      "Cycles.bm1_response",
+      "Cycles.gauge_trace",
+      "Cycles.static_zero",
+      "Cycles.sources",
+      "Cycles.local_selection",
+      "Cycles.mode_bound",
+      "Cycles.names",
+      "Cycles.positive_paths",
+      "Cycles.winding_path",
+      "Cycles.winding_trace",
+      "Cycles.spin_vacuum",
+      "Cycles.spin_thermal",
+      "Cycles.absolute_pressure",
+      "Cycles.pressure_at_mu",
+      "Cycles.thermal_fraction",
+      "Cycles.quarter",
+      "Cycles.thermal_ranks",
+      "Cycles.seam_mixing",
+      "Cycles.winding_scale",
+      "Cycles.winding_growth",
+      "Cycles.winding_ratio",
+      "Cycles.opposite_winding",
+      "Cycles.probe_entries",
+      "Cycles.kubo_formula",
+      "Cycles.optical_limit",
+      "Cycles.bm34",
+      "Cycles.coexistence",
+      "Cycles.history_measure",
+      "Cycles.pd_convergence",
+      "Cycles.winding_event",
+      "Cycles.matsubara",
+      "Cycles.bare_blocks",
+      "Cycles.bare_modes",
+      "Cycles.no_condensate",
+      "Cycles.compressibility",
+      "Cycles.number_law"
+    ]
+  }
+}
